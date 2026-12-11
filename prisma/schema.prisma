@@ -28,7 +28,7 @@ model Town {
   id Int @id @default(autoincrement())
   name String
   population Int
-  area Int
+  area Float
   poi Poi[]
 }
 
