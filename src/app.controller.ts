@@ -14,7 +14,7 @@ export class AppController {
     }
   }
 
-  @Post('/poi/:id:favourite')
+  @Post('/poi/:id/favourite')
   favPoi(
     @Param('id') poiId: string,
     @Body() body: FavDto
